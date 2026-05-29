@@ -1,0 +1,16 @@
+[
+    {
+        "id_consulta": 1,
+        "motivo": "Dolor estomacal",
+        "fecha": "2026-05-28",
+        "tratamiento": "Pastillas para el dolor e infeccion",
+        "id_mascota": 2
+    },
+    {
+        "id_consulta": 2,
+        "motivo": "Desparacitacion",
+        "fecha": "2026-05-01",
+        "tratamiento": "2 desparacitantes en la semana",
+        "id_mascota": 3
+    }
+]

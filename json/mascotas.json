@@ -1,0 +1,58 @@
+[
+    {
+        "id_mascota": 1,
+        "nombre": "Peluchina",
+        "especie": "Canino",
+        "raza": "Chihuahua",
+        "edad": 2,
+        "id_dueño": 7
+    },
+    {
+        "id_mascota": 2,
+        "nombre": "Luna",
+        "especie": "Canino",
+        "raza": "Morkie",
+        "edad": 2,
+        "id_dueño": 3
+    },
+    {
+        "id_mascota": 3,
+        "nombre": "Choremocho",
+        "especie": "felino",
+        "raza": "mestizo",
+        "edad": 2,
+        "id_dueño": 5
+    },
+    {
+        "id_mascota": 4,
+        "nombre": "Toby",
+        "especie": "Canino",
+        "raza": "Bullterrie",
+        "edad": 12,
+        "id_dueño": 5
+    },
+    {
+        "id_mascota": 5,
+        "nombre": "Canela",
+        "especie": "Canino",
+        "raza": "Caniche",
+        "edad": 5,
+        "id_dueño": 4
+    },
+    {
+        "id_mascota": 6,
+        "nombre": "Donatelo",
+        "especie": "Reptil",
+        "raza": "Tortuga",
+        "edad": 20,
+        "id_dueño": 8
+    },
+    {
+        "id_mascota": 7,
+        "nombre": "Edward ",
+        "especie": "Canino",
+        "raza": "Pug",
+        "edad": 13,
+        "id_dueño": 9
+    }
+]

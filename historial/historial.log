@@ -1,0 +1,76 @@
+2026-05-28 18:41:54,785 - El sistema inició correctamente
+2026-05-28 18:57:15,284 - El sistema inició correctamente
+2026-05-28 19:21:18,224 - El sistema inició correctamente
+2026-05-28 19:22:28,995 - Se registró un dueño: Ana Cristina
+2026-05-28 19:22:40,072 - Se mostraron los dueños
+2026-05-28 19:22:57,258 - Ingreso al módulo de mascotas
+2026-05-28 19:23:08,125 - Ingreso al módulo de mascotas
+2026-05-28 19:23:11,121 - Ingreso al módulo de mascotas
+2026-05-28 19:23:13,116 - Ingreso al módulo de mascotas
+2026-05-28 19:23:17,090 - Ingreso al módulo de mascotas
+2026-05-28 19:23:22,312 - Ingreso al módulo de consultas
+2026-05-28 19:23:26,592 - Se consultó el historial
+2026-05-28 19:24:29,883 - El sistema inició correctamente
+2026-05-28 19:24:43,795 - Se mostraron los dueños
+2026-05-28 19:25:18,837 - Se mostraron los dueños
+2026-05-28 19:25:41,933 - Se actualizó el dueño ID 1
+2026-05-28 19:25:52,770 - Se mostraron los dueños
+2026-05-28 19:25:54,736 - Se eliminó el dueño ID 1
+2026-05-28 19:26:30,896 - Se registró un dueño: Oscar Reyes
+2026-05-28 19:26:49,058 - Se registró un dueño: Ana Cristina
+2026-05-28 19:27:17,062 - Se registró un dueño: Hugo garcia
+2026-05-28 19:27:43,955 - Se registró un dueño: Isabel Santiago
+2026-05-28 19:27:49,759 - Ingreso al módulo de mascotas
+2026-05-28 19:29:12,129 - Se restauró respaldo JSON
+2026-05-28 19:29:38,572 - Se mostraron los dueños
+2026-05-28 19:30:03,723 - Se actualizó el dueño ID 2
+2026-05-28 19:30:46,529 - Se mostraron los dueños
+2026-05-28 19:30:59,956 - Se eliminó el dueño ID 2
+2026-05-28 19:41:30,374 - El sistema inició correctamente
+2026-05-28 19:43:32,545 - Se registró un dueño: Gabriel Martinez
+2026-05-28 19:52:49,243 - El sistema inició correctamente
+2026-05-28 19:54:24,002 - Se registró un dueño: Yael Robles
+2026-05-28 19:58:13,987 - Se registró mascota: Peluchina
+2026-05-28 19:59:36,275 - Se registró mascota: Luna
+2026-05-28 20:01:31,033 - Se registró mascota: Choremocho
+2026-05-28 20:02:09,051 - Se registró mascota: Toby
+2026-05-28 20:05:02,269 - Se registró mascota: Canela
+2026-05-28 20:05:06,527 - Se mostraron las mascotas
+2026-05-28 20:09:50,513 - El sistema inició correctamente
+2026-05-28 20:10:37,581 - Se registró un dueño: Oscar Reyes
+2026-05-28 20:14:45,224 - Se registró mascota: Donatelo
+2026-05-28 20:24:23,532 - El sistema inició correctamente
+2026-05-28 20:25:38,540 - Se registró consulta: Dolor estomacal
+2026-05-28 20:26:39,491 - Se mostraron las consultas
+2026-05-28 20:27:45,652 - Se registró consulta: Desparacitacion
+2026-05-28 20:27:48,828 - Se mostraron las consultas
+2026-05-28 20:31:54,195 - El sistema inició correctamente
+2026-05-28 20:34:06,126 - El sistema inició correctamente
+2026-05-28 20:34:18,564 - Se exportaron dueños a JSON
+2026-05-28 20:34:18,576 - Se exportaron mascotas a JSON
+2026-05-28 20:34:18,590 - Se exportaron consultas a JSON
+2026-05-28 20:39:45,757 - El sistema inició correctamente
+2026-05-28 20:39:47,377 - Se exportaron dueños a JSON
+2026-05-28 20:39:47,389 - Se exportaron mascotas a JSON
+2026-05-28 20:39:47,401 - Se exportaron consultas a JSON
+2026-05-28 20:42:57,883 - Se restauraron consultas desde JSON
+2026-05-28 20:43:58,648 - Se mostraron los dueños
+2026-05-28 20:49:52,563 - El sistema inició correctamente
+2026-05-28 20:51:15,404 - Se registró un dueño: Dayanna Nicole
+2026-05-28 20:53:07,231 - Se registró mascota: Edward 
+2026-05-28 20:53:30,755 - Se exportaron dueños a JSON
+2026-05-28 20:53:30,764 - Se exportaron mascotas a JSON
+2026-05-28 20:53:30,774 - Se exportaron consultas a JSON
+2026-05-28 20:54:15,702 - Se consultó el historial
+2026-05-28 20:56:42,363 - Se consultó el historial
+2026-05-28 20:56:45,459 - Se consultó el historial
+2026-05-28 20:56:58,567 - El sistema inició correctamente
+2026-05-28 20:57:01,163 - Se consultó el historial
+2026-05-28 21:02:49,376 - El sistema inició correctamente
+2026-05-28 21:05:00,252 - Se truncó la tabla consultas
+2026-05-28 21:26:55,714 - El sistema inició correctamente
+2026-05-28 21:28:08,705 - Se truncó la tabla consultas
+2026-05-28 21:31:13,155 - El sistema inició correctamente
+2026-05-28 21:31:27,189 - Se vació la tabla consultas
+2026-05-28 21:31:28,893 - Se vació la tabla mascotas
+2026-05-28 21:31:30,658 - Se vació la tabla dueños

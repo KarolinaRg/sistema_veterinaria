@@ -1,0 +1,44 @@
+[
+    {
+        "id_dueño": 3,
+        "nombre": "Ana Cristina",
+        "telefono": "55799292244",
+        "direccion": "Palo dulce"
+    },
+    {
+        "id_dueño": 4,
+        "nombre": "Hugo garcia",
+        "telefono": "5687879902",
+        "direccion": "Valladolid"
+    },
+    {
+        "id_dueño": 5,
+        "nombre": "Isabel Santiago",
+        "telefono": "3574989849",
+        "direccion": "La joya"
+    },
+    {
+        "id_dueño": 6,
+        "nombre": "Gabriel Martinez",
+        "telefono": "553839022",
+        "direccion": "Atlahuitonga"
+    },
+    {
+        "id_dueño": 7,
+        "nombre": "Yael Robles",
+        "telefono": "5573100630",
+        "direccion": "san juan tepenahuac"
+    },
+    {
+        "id_dueño": 8,
+        "nombre": "Oscar Reyes",
+        "telefono": "345678",
+        "direccion": "Av españa"
+    },
+    {
+        "id_dueño": 9,
+        "nombre": "Dayanna Nicole",
+        "telefono": "8765432",
+        "direccion": "san francisco"
+    }
+]
